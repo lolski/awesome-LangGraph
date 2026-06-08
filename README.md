@@ -41,6 +41,7 @@ Contributions welcome—see the [Contributing Guide](CONTRIBUTING.md).
   - [🛎️ Customer Ops](#️-customer-ops)
   - [📊 Data Platforms](#-data-platforms)
   - [🧮 Data Science](#-data-science)
+  - [🗄️ Database \& Persistence](#️-database--persistence)
   - [🛠️ Developer Tools](#️-developer-tools)
   - [📦 Packages](#-packages)
   - [💰 Finance \& Fintech](#-finance--fintech)
@@ -1016,6 +1017,20 @@ Browse the full template catalog here:
 | [business-science/ai-data-science-team](https://github.com/business-science/ai-data-science-team) | AI-powered data science team for common tasks | ![GitHub stars](https://img.shields.io/github/stars/business-science/ai-data-science-team?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/business-science/ai-data-science-team) |
 | [leockl/sklearn-diagnose](https://github.com/leockl/sklearn-diagnose) | AI-powered diagnostic tool for analyzing and debugging scikit-learn machine learning models | ![GitHub stars](https://img.shields.io/github/stars/leockl/sklearn-diagnose?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/leockl/sklearn-diagnose) |
 | [RichardKaranuMbuti/ScienceBridge](https://github.com/RichardKaranuMbuti/ScienceBridge) | Scientific research accelerator that analyzes datasets, generates hypotheses, and validates them through code | ![GitHub stars](https://img.shields.io/github/stars/RichardKaranuMbuti/ScienceBridge?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/RichardKaranuMbuti/ScienceBridge) |
+
+
+<div align="center">
+
+### 🗄️ Database & Persistence
+
+</div>
+
+*Database backends, checkpointers, and stores for LangGraph state persistence and long-term memory*
+
+| Project | Description | GitHub Stars |
+|---|---|---|
+| [typedb/langgraph-checkpoint-typedb](https://github.com/typedb/langgraph-checkpoint-typedb) | TypeDB-backed LangGraph checkpointer for persisting agent state across executions | ![GitHub stars](https://img.shields.io/github/stars/typedb/langgraph-checkpoint-typedb?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/typedb/langgraph-checkpoint-typedb) |
+| [typedb/langgraph-store-typedb](https://github.com/typedb/langgraph-store-typedb) | TypeDB-backed LangGraph store for long-term memory and cross-thread persistence | ![GitHub stars](https://img.shields.io/github/stars/typedb/langgraph-store-typedb?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/typedb/langgraph-store-typedb) |
 
 
 <div align="center">
